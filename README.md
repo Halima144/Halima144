@@ -1,49 +1,51 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Poppins&weight=600&size=32&pause=1000&color=AB73D1&center=true&vCenter=true&width=600&height=70&lines=Hi+there%2C+I'm+Halima+%F0%9F%91%8B;Full+Stack+Mobile+App+Developer;Building+Cross-Platform+Mobile+Apps" alt="Typing SVG" />
+<img src="screenshots/profile-banner.svg" alt="Syeda Halima Sadia, Software Engineer" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1500&color=AB73D1&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Engineer;Websites+%7C+Mobile+Apps+%7C+Desktop+Apps;MERN+Stack+%7C+React+%26+React+Native;End-to-End+Product+Development" alt="Typing SVG" />
 
 <p>
-  <img src="https://img.shields.io/badge/🎓_BS_Software_Engineering-AB73D1?style=flat-square&labelColor=1a1a1a" />
-  <!-- <img src="https://img.shields.io/badge/💼_Open_to_Work-AB73D1?style=flat-square&labelColor=1a1a1a" /> -->
+  <img src="https://img.shields.io/badge/Software_Engineering-AB73D1?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Full_Stack_(MERN)-AB73D1?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/React_%26_React_Native-AB73D1?style=for-the-badge&labelColor=1a1a1a" />
 </p>
 
 </div>
 
-<br/>
+---
 
-##  About Me
+## About
 
-I can  builds **cross-platform mobile apps** with React Native, backed by **Node.js, Express & MongoDB**. I like turning ideas into apps people actually use — clean UI, solid logic, and a backend that doesn't fall over.
+I'm a **Full-Stack Software Engineer** building **websites, mobile apps, and desktop software** from clean interfaces down to backends that hold up in real use. With **MERN Stack** at the core and **React, React Native, and Electron** on the frontend, I build complete software across every platform.
 
--  Currently building full-stack mobile apps with React Native
--  Sharpening my skills in mobile architecture and clean API design
--  Looking for a **React Native Developer** role
--  Fun fact: I enjoy statistics and math almost as much as I enjoy debugging at midnight
+| Platform | Built with |
+| --- | --- |
+| **Web** | React, Node.js, Express, MongoDB |
+| **Mobile** | React Native, NativeWind, Node.js, Express, MongoDB |
+| **Desktop** | Electron, React, Node.js, Express, SQLite |
 
-<br/>
+---
 
-##  Tech Stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/NativeWind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="screenshots/tech-stack.svg" alt="Tech stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
 
 </div>
 
-<br/>
+---
 
-##  GitHub Stats
+## Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| **Pizza-Cafe-POS** | Offline desktop POS for a restaurant: orders, payments, thermal receipts, shift tracking, and an admin dashboard | Electron, React, Node.js, Express, SQLite |
+| **SelfBuilder** | Full-stack habit and challenge tracking mobile app with user authentication, progress tracking, and cloud sync | React Native, NativeWind, Node.js, Express, MongoDB |
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
@@ -52,25 +54,33 @@ I can  builds **cross-platform mobile apps** with React Native, backed by **Node
 
 </div>
 
-<br/>
+---
 
-##  Connect With Me
+## How I Work
+
+| Clean UI | Solid Logic | Reliable Backend | Built to Ship |
+| :---: | :---: | :---: | :---: |
+| Simple, pleasant interfaces | Well-structured, maintainable code | APIs and databases that hold up under real use | Ideas turned into software people actually use |
+
+---
+
+## Let's Connect
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&pause=2000&color=AB73D1&center=true&vCenter=true&width=700&lines=Have+an+idea%3F+Let's+build+it+together.;Web+%7C+Mobile+%7C+Desktop%2C+all+in+one+place." alt="Let's build together" />
+
+<br/>
 
 <a href="https://www.linkedin.com/in/syeda-halima-sadia/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/Halima144">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="mailto:halimasa144@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<i>Open to React Native Developer opportunities — let's build something great together.</i>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Halima144&style=for-the-badge&color=ab73d1" alt="Profile views" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1d5c,100:AB73D1&height=100&section=footer" alt="" width="100%" />
 
 </div>
