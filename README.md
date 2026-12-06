@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/profile-banner.svg" alt="Syeda Halima Sadia, Software Engineer" width="100%" />
+<img src="/profile-banner.svg" alt="Syeda Halima Sadia, Software Engineer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1500&color=AB73D1&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Engineer;Websites+%7C+Mobile+Apps+%7C+Desktop+Apps;MERN+Stack+%7C+React+%26+React+Native;End-to-End+Product+Development" alt="Typing SVG" />
 
@@ -30,7 +30,7 @@ I'm a **Full-Stack Software Engineer** building **websites, mobile apps, and des
 
 <div align="center">
 
-<img src="screenshots/tech-stack.svg" alt="Tech stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
+<img src="/tech-stack.svg" alt="Tech stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
 
 </div>
 
