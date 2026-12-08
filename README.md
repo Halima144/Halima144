@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/profile-banner.svg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
+<img src="/ss/profile-banner.svg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Software_Engineering-AB73D1?style=flat-square&labelColor=161b22" />
@@ -36,7 +36,7 @@ Full-stack software engineer focused on building production-ready **web, mobile,
 ### Core Stack
 
 <div align="center">
-  <img src="/tech-stack.svg" alt="Tech Stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
+  <img src="/ss/tech-stack.svg" alt="Tech Stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
 </div>
 
 ---
