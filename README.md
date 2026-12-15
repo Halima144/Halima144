@@ -33,11 +33,27 @@ Full-stack software engineer focused on building production-ready **web, mobile,
 
 ---
 
+
 ### Core Stack
 
-<div align="center">
-  <img src="/ss/tech-stack.svg" alt="Tech Stack: React, React Native, Node.js, Express, MongoDB, SQLite, Electron" width="100%" />
-</div>
+**Frontend Development**
+React • HTML5 • CSS3 • JavaScript • Tailwind CSS
+
+**Mobile Development**
+React Native • NativeWind
+
+**Backend Development**
+Node.js • Express.js • REST APIs
+
+**Database Management**
+MongoDB • SQLite
+
+**Desktop Development**
+Electron
+
+**Development Tools**
+Git • GitHub • Visual Studio Code
+
 
 ---
 
@@ -92,9 +108,14 @@ Full-stack habit and challenge tracking mobile application.
 
 ---
 
-### GitHub Activity
+---
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Halima144&show_icons=true&title_color=ab73d1&icon_color=ab73d1&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&count_private=true" height="160px" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Halima144&layout=compact&title_color=ab73d1&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" height="160px" />
-</div>
+### Currently Exploring
+
+- AI Automation & intelligent workflow automation.
+- AI Engineering and AI-powered application development.
+- Integrating LLMs and AI APIs into real-world applications.
+- Building AI-powered tools and automating business processes.
+- Exploring AI agents and intelligent systems.
+
+---
