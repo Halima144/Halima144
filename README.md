@@ -28,7 +28,7 @@ Full-stack software engineer focused on building production-ready **web, mobile,
 | Platform | Stack |
 | :--- | :--- |
 | **Web** | React, Node.js, Express, MongoDB / PostgreSQL |
-| **Mobile** | React Native (CLI), TypeScript, NativeWind, Zustand, Node.js |
+| **Mobile** | React Native (CLI and Expo), TypeScript, NativeWind, Zustand, Node.js |
 | **Desktop** | Electron, React, Vite, Express, SQLite |
 
 ---
@@ -43,14 +43,52 @@ Full-stack software engineer focused on building production-ready **web, mobile,
 
 ### Selected Work
 
-#### **Pizza-Cafe-POS** — `Electron` `React` `Node.js` `Express` `SQLite`
-Offline-first desktop Point of Sale application for restaurant operations.
-* Handles order management, split/cash payments, thermal receipt printing, shift tracking, and admin reporting.
-* Packaged as a standalone Windows executable with local SQLite storage.
+#### Munafa POS
+<sub>Desktop &nbsp;|&nbsp; Electron, React, Node.js, Express, SQLite</sub>
 
-#### **SelfBuilder** — `React Native` `TypeScript` `Node.js` `Express` `MongoDB`
+Offline-first Point of Sale application built for a real pizza cafe.
+* Order management, split and cash payments, thermal receipt printing, shift tracking and admin reporting.
+* Packaged as a standalone Windows executable with local SQLite storage.
+* Source code is private. Demo with screenshots and architecture is public, full code walkthrough on request.
+
+<p>
+  <a href="https://github.com/Halima144/Demo-POS">
+    <img src="https://img.shields.io/badge/GitHub-View_Demo-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Demo" />
+  </a>
+  <a href="mailto:halimasa144@gmail.com?subject=Munafa%20POS%20source%20code%20request">
+    <img src="https://img.shields.io/badge/Email-Request_Source-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Request Source" />
+  </a>
+</p>
+
+<br/>
+
+#### Munafa POS Mobile
+<sub>Mobile &nbsp;|&nbsp; React Native, Expo, Node.js, Express</sub>
+
+Companion app that lets the owner monitor the business from a phone, using the same backend as the desktop POS.
+* Admin-only login with Bearer token authentication, token stored in encrypted device storage.
+* Sales reports with date range filter, orders, menu, customers, staff, shifts, purchases and suppliers.
+* Central API client with request timeout, automatic logout on expired session and environment-based configuration.
+
+<p>
+  <a href="https://github.com/Halima144/MunafaApp">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Repository" />
+  </a>
+</p>
+
+<br/>
+
+#### SelfBuilder
+<sub>Mobile &nbsp;|&nbsp; React Native, TypeScript, Node.js, Express, MongoDB</sub>
+
 Full-stack habit and challenge tracking mobile application.
-* Supports JWT authentication, active challenge workflows, daily progress tracking, and cloud state sync.
+* JWT authentication, active challenge workflows, daily progress tracking and cloud state sync.
+
+<p>
+  <a href="https://github.com/Halima144/SelfBuilder">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Repository" />
+  </a>
+</p>
 
 ---
 
