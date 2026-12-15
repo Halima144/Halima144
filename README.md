@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/ss/profile-banner.svg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
+<img src="/ss/profile-banner2.svg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Software_Engineering-AB73D1?style=flat-square&labelColor=161b22" />
