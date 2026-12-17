@@ -1,21 +1,8 @@
 <div align="center">
 
-<img src="/ss/profile-banner2.svg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
+<img src="/ss/banner.jpeg" alt="Syeda Halima Sadia — Software Engineer" width="100%" />
 
-<p>
-  <img src="https://img.shields.io/badge/Software_Engineering-AB73D1?style=flat-square&labelColor=161b22" />
-  <img src="https://img.shields.io/badge/Full_Stack_(MERN)-AB73D1?style=flat-square&labelColor=161b22" />
-  <img src="https://img.shields.io/badge/React_%26_React_Native-AB73D1?style=flat-square&labelColor=161b22" />
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/syeda-halima-sadia/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:halimasa144@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<br/><br/>
 
 </div>
 
@@ -23,16 +10,9 @@
 
 ### Overview
 
-Full-stack software engineer focused on building production-ready **web, mobile, and desktop applications** across a unified JavaScript/TypeScript stack. Experienced with REST APIs, relational and document databases, and cross-platform UI engineering.
-
-| Platform | Stack |
-| :--- | :--- |
-| **Web** | React, Node.js, Express, MongoDB / PostgreSQL |
-| **Mobile** | React Native (CLI and Expo), TypeScript, NativeWind, Zustand, Node.js |
-| **Desktop** | Electron, React, Vite, Express, SQLite |
+Full-stack software engineer focused on building production-ready **web, mobile, and desktop applications** across a unified JavaScript/TypeScript stack. On the web, I work with React, Node.js, Express, and MongoDB / PostgreSQL. For mobile, I build with React Native (CLI and Expo), TypeScript, NativeWind, Zustand, and Node.js, and for desktop, with Electron, React, Vite, Express, and SQLite. I am experienced with REST APIs, relational and document databases, and cross-platform UI engineering.
 
 ---
-
 
 ### Core Stack
 
@@ -54,7 +34,6 @@ Electron
 **Development Tools**
 Git • GitHub • Visual Studio Code
 
-
 ---
 
 ### Selected Work
@@ -62,17 +41,14 @@ Git • GitHub • Visual Studio Code
 #### Munafa POS
 <sub>Desktop &nbsp;|&nbsp; Electron, React, Node.js, Express, SQLite</sub>
 
-Offline-first Point of Sale application built for a real pizza cafe.
-* Order management, split and cash payments, thermal receipt printing, shift tracking and admin reporting.
-* Packaged as a standalone Windows executable with local SQLite storage.
-* Source code is private. Demo with screenshots and architecture is public, full code walkthrough on request.
+Offline-first Point of Sale application built for a real pizza cafe. It handles order management, split and cash payments, thermal receipt printing, shift tracking and admin reporting, and is packaged as a standalone Windows executable with local SQLite storage. The source code is private, but a demo with screenshots and architecture is public, and a full code walkthrough is available on request.
 
 <p>
   <a href="https://github.com/Halima144/Demo-POS">
-    <img src="https://img.shields.io/badge/GitHub-View_Demo-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Demo" />
+    <img src="https://img.shields.io/badge/GitHub-View_Demo-4C6F62?style=for-the-badge&logo=github&logoColor=white&labelColor=070A0F" alt="View Demo" />
   </a>
   <a href="mailto:halimasa144@gmail.com?subject=Munafa%20POS%20source%20code%20request">
-    <img src="https://img.shields.io/badge/Email-Request_Source-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Request Source" />
+    <img src="https://img.shields.io/badge/Email-Request_Source-4C6F62?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070A0F" alt="Request Source" />
   </a>
 </p>
 
@@ -81,14 +57,11 @@ Offline-first Point of Sale application built for a real pizza cafe.
 #### Munafa POS Mobile
 <sub>Mobile &nbsp;|&nbsp; React Native, Expo, Node.js, Express</sub>
 
-Companion app that lets the owner monitor the business from a phone, using the same backend as the desktop POS.
-* Admin-only login with Bearer token authentication, token stored in encrypted device storage.
-* Sales reports with date range filter, orders, menu, customers, staff, shifts, purchases and suppliers.
-* Central API client with request timeout, automatic logout on expired session and environment-based configuration.
+Companion app that lets the owner monitor the business from a phone, using the same backend as the desktop POS. It offers admin-only login with Bearer token authentication, with the token stored in encrypted device storage, along with sales reports with a date range filter, orders, menu, customers, staff, shifts, purchases and suppliers. A central API client handles request timeouts, automatic logout on expired sessions and environment-based configuration.
 
 <p>
   <a href="https://github.com/Halima144/MunafaApp">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Repository" />
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-4C6F62?style=for-the-badge&logo=github&logoColor=white&labelColor=070A0F" alt="View Repository" />
   </a>
 </p>
 
@@ -97,25 +70,24 @@ Companion app that lets the owner monitor the business from a phone, using the s
 #### SelfBuilder
 <sub>Mobile &nbsp;|&nbsp; React Native, TypeScript, Node.js, Express, MongoDB</sub>
 
-Full-stack habit and challenge tracking mobile application.
-* JWT authentication, active challenge workflows, daily progress tracking and cloud state sync.
+Full-stack habit and challenge tracking mobile application with JWT authentication, active challenge workflows, daily progress tracking and cloud state sync.
 
 <p>
   <a href="https://github.com/Halima144/SelfBuilder">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-AB73D1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="View Repository" />
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-4C6F62?style=for-the-badge&logo=github&logoColor=white&labelColor=070A0F" alt="View Repository" />
   </a>
 </p>
 
 ---
 
----
-
 ### Currently Exploring
 
-- AI Automation & intelligent workflow automation.
-- AI Engineering and AI-powered application development.
-- Integrating LLMs and AI APIs into real-world applications.
-- Building AI-powered tools and automating business processes.
-- Exploring AI agents and intelligent systems.
+I am currently exploring AI automation, intelligent workflows and AI engineering, with a focus on integrating LLMs and AI APIs into real-world applications. I am also interested in AI agents and intelligent systems, and in building AI-powered tools that automate business processes.
 
----
+### Contact Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/syeda-halima-sadia/"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="36" height="36" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:halimasa144@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="36" height="36" /></a>
+</div>
