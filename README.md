@@ -10,7 +10,7 @@
 
 ### Overview
 
-Full-stack software engineer focused on building production-ready **web, mobile, and desktop applications** across a unified JavaScript/TypeScript stack. On the web, I work with React, Node.js, Express, and MongoDB / PostgreSQL. For mobile, I build with React Native (CLI and Expo), TypeScript, NativeWind, Zustand, and Node.js, and for desktop, with Electron, React, Vite, Express, and SQLite. I am experienced with REST APIs, relational and document databases, and cross-platform UI engineering.
+Full-stack software engineer focused on building production-ready web, mobile, and desktop applications across a unified JavaScript/TypeScript stack. On the web, I work with React, Node.js, Express, and MongoDB / PostgreSQL. For mobile, I build with React Native (CLI and Expo), TypeScript, NativeWind, Zustand, and Node.js, and for desktop, with Electron, React, Vite, Express, and SQLite. I am experienced with REST APIs, relational and document databases, and cross-platform UI engineering.
 
 ---
 
@@ -82,7 +82,7 @@ Full-stack habit and challenge tracking mobile application with JWT authenticati
 
 ### Currently Exploring
 
-I am currently exploring AI automation, intelligent workflows and AI engineering, with a focus on integrating LLMs and AI APIs into real-world applications. I am also interested in AI agents and intelligent systems, and in building AI-powered tools that automate business processes.
+I am currently working with **AI** and **LLMs**, with a focus on integrating AI APIs into real-world applications, prompt engineering, building AI agents and developing AI-powered tools that automate business processes. Alongside this, I am exploring **DevOps**, including Docker, CI/CD pipelines and cloud deployment.
 
 ### Contact Me
 
